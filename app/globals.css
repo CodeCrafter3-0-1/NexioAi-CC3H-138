@@ -1,0 +1,172 @@
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Space+Grotesk:wght@500;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: "Segoe UI", "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+}
+
+.logo-wordmark {
+  line-height: 1;
+  transition: transform 220ms ease;
+}
+
+.logo-main {
+  font-family: "Space Grotesk", "Outfit", "Segoe UI", sans-serif;
+  font-size: 2rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  background: linear-gradient(120deg, #f8fbff 10%, #93c5fd 48%, #22d3ee 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  text-shadow: 0 6px 20px rgba(34, 211, 238, 0.22);
+}
+
+.logo-sub {
+  font-family: "Space Grotesk", "Outfit", "Segoe UI", sans-serif;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  padding: 0.14rem 0.42rem 0.2rem;
+  border-radius: 9999px;
+  color: #ffffff;
+  background: linear-gradient(90deg, #22d3ee, #3b82f6);
+  box-shadow: 0 8px 20px rgba(59, 130, 246, 0.32);
+  transition: transform 220ms ease, box-shadow 220ms ease;
+}
+
+.group:hover .logo-wordmark {
+  transform: translateY(-1px);
+}
+
+.group:hover .logo-sub {
+  transform: translateY(-1px) scale(1.04);
+  box-shadow: 0 10px 26px rgba(59, 130, 246, 0.42);
+}
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222 47% 11%;
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+    --primary: 206 100% 45%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 210 40% 96%;
+    --secondary-foreground: 222 47% 11%;
+    --muted: 210 40% 96%;
+    --muted-foreground: 215 20% 45%;
+    --accent: 206 100% 97%;
+    --accent-foreground: 222 47% 11%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 206 100% 45%;
+    --chart-1: 12 76% 61%;
+    --chart-2: 173 58% 39%;
+    --chart-3: 197 37% 24%;
+    --chart-4: 43 74% 66%;
+    --chart-5: 27 87% 67%;
+    --chart-primary: 195 95% 55%;
+    --chart-success: 155 70% 45%;
+    --chart-warning: 40 90% 55%;
+    --chart-danger: 350 88% 62%;
+    --chart-grid: 220 14% 30%;
+    --radius: 0.5rem;
+  }
+  .dark {
+    --background: 220 35% 8%;
+    --foreground: 210 40% 97%;
+    --card: 220 31% 11%;
+    --card-foreground: 210 40% 97%;
+    --popover: 220 31% 11%;
+    --popover-foreground: 210 40% 97%;
+    --primary: 217 91% 60%;
+    --primary-foreground: 220 40% 12%;
+    --secondary: 220 22% 16%;
+    --secondary-foreground: 210 40% 97%;
+    --muted: 220 22% 16%;
+    --muted-foreground: 215 20% 70%;
+    --accent: 220 22% 18%;
+    --accent-foreground: 210 40% 97%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 220 21% 24%;
+    --input: 220 21% 24%;
+    --ring: 217 91% 60%;
+    --chart-1: 220 70% 50%;
+    --chart-2: 160 60% 45%;
+    --chart-3: 30 80% 55%;
+    --chart-4: 280 65% 60%;
+    --chart-5: 340 75% 55%;
+    --chart-primary: 192 95% 58%;
+    --chart-success: 158 75% 44%;
+    --chart-warning: 40 92% 58%;
+    --chart-danger: 350 85% 63%;
+    --chart-grid: 214 18% 35%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground min-h-screen;
+    background-image: radial-gradient(
+        circle at 12% -8%,
+        rgba(96, 165, 250, 0.18),
+        transparent 36%
+      ),
+      radial-gradient(
+        circle at 90% 0%,
+        rgba(125, 211, 252, 0.16),
+        transparent 36%
+      ),
+      linear-gradient(to bottom, rgba(248, 250, 252, 1), rgba(241, 245, 249, 1));
+  }
+
+  .dark body {
+    background-image: radial-gradient(
+        circle at 14% -10%,
+        rgba(96, 165, 250, 0.14),
+        transparent 34%
+      ),
+      radial-gradient(
+        circle at 88% 0%,
+        rgba(99, 102, 241, 0.09),
+        transparent 34%
+      ),
+      linear-gradient(to bottom, rgba(15, 23, 42, 0.98), rgba(2, 6, 23, 1));
+  }
+}
+
+@layer utilities {
+  .gradient {
+    @apply bg-gradient-to-r from-blue-300 via-indigo-200 to-sky-300;
+  }
+  .gradient-title {
+    @apply gradient font-extrabold tracking-tighter text-transparent bg-clip-text pb-2 pr-2;
+  }
+}
+
+@keyframes rise-fade {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.analytics-enter {
+  animation: rise-fade 0.2s ease-out both;
+}

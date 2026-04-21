@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="88" viewBox="0 0 360 88" fill="none">
+  <defs>
+    <linearGradient id="nexioGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="358" height="86" rx="14" fill="#FFFFFF" stroke="#D9E4FF"/>
+
+  <g transform="translate(18, 22)">
+    <text x="0" y="31"
+      font-family="Segoe UI, Arial, sans-serif"
+      font-size="36"
+      font-weight="800"
+      letter-spacing="1.5"
+      fill="#0F172A">NEXIO</text>
+
+    <rect x="162" y="2" width="74" height="34" rx="9" fill="url(#nexioGrad)"/>
+    <text x="179" y="27"
+      font-family="Segoe UI, Arial, sans-serif"
+      font-size="19"
+      font-weight="800"
+      letter-spacing="1.2"
+      fill="#FFFFFF">AI</text>
+
+    <path d="M252 9C261 9 268 16 268 25C268 34 261 41 252 41C243 41 236 34 236 25C236 16 243 9 252 9Z" fill="#E0F2FE"/>
+    <path d="M252 13.5C258.4 13.5 263.5 18.6 263.5 25C263.5 31.4 258.4 36.5 252 36.5C245.6 36.5 240.5 31.4 240.5 25C240.5 18.6 245.6 13.5 252 13.5Z" fill="url(#nexioGrad)"/>
+    <circle cx="252" cy="25" r="4.2" fill="#FFFFFF"/>
+  </g>
+</svg>
